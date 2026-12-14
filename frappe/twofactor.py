@@ -109,6 +109,13 @@ def cache_2fa_data(user, token, otp_secret, tmp_id):
 
 def two_factor_is_enabled_for_(user):
 	"""Check if 2factor is enabled for user."""
+	# TECHO: Site-specific Administrator 2FA exception.
+	if (
+		getattr(user, "name", user) == "Administrator"
+		and str(frappe.conf.get("techo_admin_2fa_bypass", 0)).lower() in ("1", "true")
+	):
+		return False
+
 	if isinstance(user, str):
 		user = frappe.get_doc("User", user)
 	roles = [d.role for d in user.roles or []] + [ALL_USER_ROLE]

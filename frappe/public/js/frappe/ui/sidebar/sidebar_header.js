@@ -368,7 +368,7 @@ frappe.ui.SidebarHeader = class SidebarHeader {
 		const icon = frappe.get_module_icon(this.sidebar.current_module) || sidebar?.header_icon;
 		this.header_icon = icon
 			? frappe.utils.icon(icon, "md")
-			: frappe.utils.desktop_icon(this.title || "", "gray", "sm");
+			: frappe.utils.desktop_icon(this.title || "", this.title === "Solar" ? "green" : "gray", "sm");
 	}
 
 	// The mark the header draws.
