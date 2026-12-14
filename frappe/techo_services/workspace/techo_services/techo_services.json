@@ -1,0 +1,49 @@
+{
+ "app": "frappe",
+ "charts": [],
+ "content": "[{\"id\":\"-9jfHtikrR\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Techo Services<b></b></span>\",\"col\":12}},{\"id\":\"OjM-V6jmID\",\"type\":\"paragraph\",\"data\":{\"text\":\"Manage custom features and integrations\",\"col\":12}},{\"id\":\"gHvbDJfja_\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total Services\",\"col\":4}},{\"id\":\"fgWAC1mboc\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Available Services\",\"col\":4}},{\"id\":\"M1zR15AeOH\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Under Development\",\"col\":4}},{\"id\":\"tqOx6tnomW\",\"type\":\"paragraph\",\"data\":{\"text\":\"Available Features\",\"col\":12}},{\"id\":\"H9r4N85tpZ\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Techo Service\",\"col\":4}}]",
+ "creation": "2026-10-15 15:21:13.398905",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "icon": "",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Techo Services",
+ "link_type": "DocType",
+ "links": [],
+ "modified": "2026-10-15 15:59:57.260598",
+ "modified_by": "Administrator",
+ "module": "Techo Services",
+ "name": "Techo Services",
+ "number_cards": [
+  {
+   "label": "Total Services",
+   "number_card_name": "Total Services"
+  },
+  {
+   "label": "Available Services",
+   "number_card_name": "Available Services"
+  },
+  {
+   "label": "Under Development",
+   "number_card_name": "Under Development"
+  }
+ ],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Techo Service",
+   "label": "Techo Service",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [],
+ "title": "Techo Services",
+ "type": "Workspace"
+}
